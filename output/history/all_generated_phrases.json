@@ -25839,7 +25839,399 @@
       "transliteration": "Jokhon shvabhavik lage, tokhon banglay bolo,",
       "category": "Wisdom",
       "generated_at": "2026-12-02T22:26:03.056439"
+    },
+    {
+      "english": "I’d like the chicken burger, please.",
+      "bengali": "আমি চিকেন বার্গারটা চাই, দয়া করে।",
+      "transliteration": "Ami CHIKen BARGAR-ta CHAI, DAYA kore.",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "What’s the spiciest level you offer?",
+      "bengali": "আপনাদের সবচেয়ে ঝালটা কী রকম?",
+      "transliteration": "Apnader SHOBCHAYE ZHAL-ta Ki ROKOM?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Can I get it less oily?",
+      "bengali": "এটা একটু কম তেলে করা যাবে কি?",
+      "transliteration": "E-ta EKtu KOM tel-e kora jabe ki?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Do you have halal meat options?",
+      "bengali": "আপনার কাছে হালাল মিট আছে?",
+      "transliteration": "Apnar kache HALAL MEAT ache?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Is the bread toasted fresh?",
+      "bengali": "রুটিটা কি সদ্য টোস্ট করা হয়?",
+      "transliteration": "RUTI-ta ki SODDY TOAST kora hoy?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Could I add cheese to mine?",
+      "bengali": "এটার সঙ্গে কি চিজ যোগ করা যাবে?",
+      "transliteration": "Etar SONGE ki CHIJ joga kora jabe?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Do you have a rice bowl option?",
+      "bengali": "চাল দিয়ে বোলের কোনো অপশন আছে?",
+      "transliteration": "Chal diye BOL-er kono option ache?",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I choose effort over instant comfort.",
+      "bengali": "আমি তাত্ক্ষণিক আরামের চেয়ে চেষ্টা বেছে নিই।",
+      "transliteration": "Ami tatkshanik aramer cheye cheshta bHeshe ni",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I keep promises to my future.",
+      "bengali": "আমি আমার ভবিষ্যতের কাছে প্রতিজ্ঞা রাখি।",
+      "transliteration": "Ami amar bhobishoter kache protijjonA rAki",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Today, I do it before I overthink.",
+      "bengali": "আজ, আমি অতিরিক্ত ভাবার আগে কাজটা করি।",
+      "transliteration": "Aaj, ami otiRikt bhabar age kajTa kori",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "One sentence, then I start moving.",
+      "bengali": "একটা বাক্য, তারপর আমি নড়তে শুরু করি।",
+      "transliteration": "EktA bochyon, tarpor ami nড়te shuru kori",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I let curiosity lead my next step.",
+      "bengali": "আমি কৌতূহলকে আমার পরের ধাপের নেতৃত্ব দিই।",
+      "transliteration": "Ami koutuholke amar porer dhaper netritTo dii",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I thank my body, then I go.",
+      "bengali": "আমি আমার শরীরকে ধন্যবাদ দিই, তারপর আমি এগোই।",
+      "transliteration": "Ami amar shorirke dhonnobAd dii, tarpor ami egoi",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Even small progress counts, I notice it.",
+      "bengali": "ছোট অগ্রগতিও গণ্য, আমি সেটা লক্ষ্য করি।",
+      "transliteration": "Choto ogrogotio gonny, ami setA lokkho kori",
+      "category": "Inspiration",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Thanks for being my true friend",
+      "bengali": "আমার সত্যিকারের বন্ধু হয়ে থাকার জন্য ধন্যবাদ",
+      "transliteration": "thankaS foR BEE-ING MAAR TUWRU FO-NDhu",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "You always make time for me",
+      "bengali": "তুমি সবসময় আমার জন্য সময় বার করো",
+      "transliteration": "tu-mi SHOB-SHOMOY amar JONNo SHOMOY BA-R KORO",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "We stay close, even busy days",
+      "bengali": "ব্যস্ত দিনেও আমরা কাছাকাছি থাকি",
+      "transliteration": "BYOS-TO di-noo-teo amra KACHAA-KA-CHE THAKI",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I feel seen when you text",
+      "bengali": "তুমি মেসেজ করলে আমি দেখা পাই",
+      "transliteration": "tu-mi MEH-sej KOR-le ami DE-KHA pai",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Let s walk, talk, and breathe",
+      "bengali": "চলো হাঁটি, কথা বলি, একটু শ্বাস নিই",
+      "transliteration": "chO-lo HAN-tee, KA-tha bo-li, EK-tu shaAS n-ei",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Call me, I will pick up",
+      "bengali": "ডাকলে ফোন ধরব, আমি ধরবই",
+      "transliteration": "DAK-le fon DHOR-b, ami DHOR-bai",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Your vibe calms my nerves",
+      "bengali": "তোমার আবহ আমার নার্ভ শান্ত করে",
+      "transliteration": "to-maar a-boh AM-ar NAIRV shaANT kore",
+      "category": "Friendship",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "My skills are leveling up, quietly.",
+      "bengali": "আমার দক্ষতা ধীরে ধীরে লেভেল আপ হচ্ছে।",
+      "transliteration": "amar dHKKHoTA dhIre dhIre LEVEL UP hocchE",
+      "category": "Growth",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I learn, then apply it today.",
+      "bengali": "আমি শিখি, তারপর আজই প্রয়োগ করি।",
+      "transliteration": "ami sHIkhi, tHEn aaji prAyog kOri",
+      "category": "Growth",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I’m stretching comfort, one task.",
+      "bengali": "আমি আরাম ছাড়িয়ে যাচ্ছি, এক একটা কাজ করে।",
+      "transliteration": "ami Aram chHariye yAcchhi, ek eKTa kAj kOre",
+      "category": "Growth",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "A hard day still moves me forward.",
+      "bengali": "একটা কঠিন দিনও আমাকে এগিয়ে দেয়।",
+      "transliteration": "ekTa kothin din-o AmAkE egiye dAy",
+      "category": "Growth",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I track progress, not perfection.",
+      "bengali": "আমি নিখুঁত না, অগ্রগতি দেখি।",
+      "transliteration": "ami nikhut nA, ogrOggoti dEki",
+      "category": "Growth",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I ask questions, and grow faster.",
+      "bengali": "আমি প্রশ্ন করি, আর দ্রুত এগোই।",
+      "transliteration": "ami prShn kOri, ar drutO egiye i",
+      "category": "Growth",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I speak up, and my voice gains.",
+      "bengali": "আমি কথা বলি, আমার কণ্ঠ শক্ত হয়।",
+      "transliteration": "ami kAtha boli, amar konTh shokht hoy",
+      "category": "Growth",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I feel joy brewing in my chest",
+      "bengali": "আমার বুকের ভেতর আনন্দ ফুটতে থাকে,",
+      "transliteration": "aamar buk-er bhitor aanondo phut-te thake,",
+      "category": "Joy",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Joy shows up when I thank myself",
+      "bengali": "আমি নিজেকে ধন্যবাদ দিলেই আনন্দ আসে,",
+      "transliteration": "ami nije-ke dhonnobad dilei aanondo ashe,",
+      "category": "Joy",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "A tidy desk, and my mind relaxes",
+      "bengali": "পরিষ্কার ডেস্ক দেখলে, মনটা শান্ত হয়ে যায়,",
+      "transliteration": "porishkar desk dekh-le, mon-ta shaant hoye jaay,",
+      "category": "Joy",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I choose joy during a slow commute",
+      "bengali": "ধীর গতির যাতায়াতে আমি আনন্দ বেছে নিই,",
+      "transliteration": "dheer gothir yaatayaat-e ami aanondo boche ni,",
+      "category": "Joy",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Joy is hearing my favorite song start",
+      "bengali": "আমার প্রিয় গানটা শুরু হলেই আনন্দ লাগে,",
+      "transliteration": "aamar priyo gaan-ta shuru holei aanondo laage,",
+      "category": "Joy",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I text back, and my shoulders drop",
+      "bengali": "আমি উত্তরটা পাঠালেই, কাঁধ দুটো নেমে যায়,",
+      "transliteration": "ami uttor-ta paathaal-ei, kaandh du’to neme jaay,",
+      "category": "Joy",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "A hot shower turns my mood bright",
+      "bengali": "গরম শাওয়ার আমাকে একদম উজ্জ্বল করে,",
+      "transliteration": "gorom shower aama-ke ekdom ujjol kore,",
+      "category": "Joy",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I tie my shoelaces, slowly.",
+      "bengali": "আমি সাবধানে জুতার ফিতা বাঁধি, ধীরে ধীরে।",
+      "transliteration": "ami sabdhane jūtar fita bāndhi, DHEERE DHEERE",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I say good morning to my family.",
+      "bengali": "আমি পরিবারের সবাইকে সুপ্রভাত জানাই।",
+      "transliteration": "ami paribaarer sobāike SUPROBHAT janāi",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I make a quick coffee, then go.",
+      "bengali": "আমি দ্রুত কফি বানাই, তারপর বের হই।",
+      "transliteration": "ami druto kofi bānai, tarpor ber hai",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I wipe the kitchen counter clean.",
+      "bengali": "আমি রান্নাঘরের কাউন্টারটা মুছে পরিষ্কার করি।",
+      "transliteration": "ami raṇṇāghorer kauṇṭaarta mūche porīshkar kori",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I check my keys, wallet, and badge.",
+      "bengali": "আমি চাবি, মানিব্যাগ আর আইডি ব্যাজ মিলিয়ে দেখি।",
+      "transliteration": "ami chābi, maani bāg ar ai-di beja miliye dekhi",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I read a few lines of news.",
+      "bengali": "আমি কিছুক্ষণ খবরের কয়েক লাইন পড়ি।",
+      "transliteration": "ami kichukkhon khoborer koyek laain pāRi",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I pack lunch leftovers in a box.",
+      "bengali": "আমি আগের খাবারের বাকিটা বক্সে ভরে নিই।",
+      "transliteration": "ami ageer khaabaarer bākita boks-e bhore niye ni",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I’m mostly on the same page",
+      "bengali": "আমি বেশিরভাগ ক্ষেত্রেই আপনার সাথেই আছি",
+      "transliteration": "Ami BESHIRBHAG KSHETREI APNAR SATHEI ACHI",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "That sounds convincing to me",
+      "bengali": "আমার কাছে কথাটা বেশ বিশ্বাসযোগ্য মনে হচ্ছে",
+      "transliteration": "Amar KACHHE KOTHATA BESH BISWASJOGGO MONE HOCHE",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I agree, but not entirely",
+      "bengali": "আমি একমত, তবে পুরোটা নয়",
+      "transliteration": "Ami EKMOT, Tobe POROTA NA",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I’m not sure I buy that",
+      "bengali": "আমি নিশ্চিত নই, আমি সেটা মানতে পারছি না",
+      "transliteration": "Ami CHONNITO NOI, Ami Seta MANte Parছি NA",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I hear you, still I disagree",
+      "bengali": "আপনাকে বুঝতে পারছি, তবু আমি দ্বিমত করছি",
+      "transliteration": "Apnake BUJhte Parchi, TObu Ami DWiMAT korchi",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Let’s think about it another way",
+      "bengali": "আরেকভাবে ভাবি, তাহলে ভালো হবে",
+      "transliteration": "ARekbhabe BHABI, TAHOLE BHALO HOBE",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "I’m with you on that part",
+      "bengali": "ওই অংশটাতে আমি আপনার সাথে আছি",
+      "transliteration": "Oi BHAGtaTE Ami APnar SATHEI ACHI",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "How do I get to the museum?",
+      "bengali": "মিউজিয়ামে যেতে আমাকে কীভাবে যাবেন?",
+      "transliteration": "MJUZIYAme jete amake KHIVABE JABEN?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Can you tell me the quickest route?",
+      "bengali": "দয়া করে দ্রুততম পথটা বলবেন?",
+      "transliteration": "DAya kore drutotomo pothata bolben?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "What bus number goes there?",
+      "bengali": "ওখানে কোন বাস নম্বর যায়?",
+      "transliteration": "Okhane KON bus NOMBOR jaye?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Do I need to take a tram?",
+      "bengali": "ওখানে যেতে কি ট্রাম নিতে হবে?",
+      "transliteration": "Okhane jete ki TRAM nite hobe?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Where should I get off?",
+      "bengali": "আমি কোথায় নেমে যাব?",
+      "transliteration": "Ami KHOTAY neme jabo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Is this route good for wheelchairs?",
+      "bengali": "চেয়ারচালিত চলার জন্য এই রাস্তাটা ভালো?",
+      "transliteration": "Cheyar-chalito cholAR jonno ei rastaTA bhalo?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T01:46:40.371852"
+    },
+    {
+      "english": "Is the station inside that complex?",
+      "bengali": "ওই ভবনের ভিতরেই কি স্টেশন আছে?",
+      "transliteration": "Oyi bhaboner bhitorei ki STESHON ache?",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-04T01:46:40.371852"
     }
   ],
-  "last_updated": "2026-12-02T22:26:03.056439"
+  "last_updated": "2026-12-04T01:46:40.371852"
 }
