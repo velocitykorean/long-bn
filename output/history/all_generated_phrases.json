@@ -29367,7 +29367,399 @@
       "transliteration": "NIKoter auto STAand-ta KOTHAY?",
       "category": "Common Native Slang",
       "generated_at": "2026-12-12T15:22:54.059059"
+    },
+    {
+      "english": "Ask for space, then return stronger.",
+      "bengali": "জায়গা চাই, তারপর আরও শক্ত হয়ে ফিরো।",
+      "transliteration": "Jaigā cāi, tôr bōr e śākhtī hoye phirō.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "You can rebuild, piece by piece.",
+      "bengali": "তুমি টুকরো টুকরো করে আবার গড়তে পারো।",
+      "transliteration": "Tumi tukrō tukrō kore abar gôṛte parō.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Be kind to yourself, and firm.",
+      "bengali": "নিজের প্রতি দয়ালু থেকো, আবারও দৃঢ় থাকো।",
+      "transliteration": "Nijer proti doyālū thêko, abarō dr̥ṛho thāko.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Speak honestly, but keep your dignity.",
+      "bengali": "সত্য করে বলো, কিন্তু মর্যাদা রাখো।",
+      "transliteration": "Sôtyo kore bōlō, kintu moryādā rākō.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Choose discipline over mood swings.",
+      "bengali": "মেজাজের বদল নয়, শৃঙ্খলা বেছে নাও।",
+      "transliteration": "Mejājer bôdl nōy, shṛṅkhālā bēchē nāo.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Let your body lead, slowly.",
+      "bengali": "শরীরকে আগে যেতে দাও, ধীরে।",
+      "transliteration": "Shôrer ke āge jete dāo, dhīrē.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Say one clear thing, then pause.",
+      "bengali": "একটা পরিষ্কার কথা বলো, তারপর থামো।",
+      "transliteration": "Ektā porshilkār kathā bōlō, tôr bār thāmō.",
+      "category": "Strength",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Where is my airline counter?",
+      "bengali": "আমার এয়ারলাইনের কাউন্টারটা কোথায়?",
+      "transliteration": "Amar eairlainer kauntaar-ta kothay?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Is this line for international flights?",
+      "bengali": "এটা কি আন্তর্জাতিক ফ্লাইটের লাইন?",
+      "transliteration": "Eta ki aantorjatik phlait-er lain?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I lost my boarding pass, please.",
+      "bengali": "আমার বোর্ডিং পাস হারিয়ে গেছে, দয়া করে।",
+      "transliteration": "Amar boording paas hariye geche, daya kore.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Do I need to remove my laptop?",
+      "bengali": "ল্যাপটপটা কি খুলে দেখাতে হবে?",
+      "transliteration": "Lap-top-ta ki khule dekha-te hobe?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I’m worried about my connection.",
+      "bengali": "আমার কনেকশনে সমস্যা হবে বলে চিন্তা হচ্ছে।",
+      "transliteration": "Amar konekshone shomossa hobe bole chinta hochhe.",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I want to exchange money, where?",
+      "bengali": "আমি টাকা বদলাতে চাই, কোথায়?",
+      "transliteration": "Ami taka bodlate chai, kothay?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Is water and snacks available here?",
+      "bengali": "এখানে কি পানি আর স্ন্যাকস পাওয়া যায়?",
+      "transliteration": "Ekhane ki paani aar snack-s paoa jaay?",
+      "category": "Travel & Airport",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Hydrate now, then train.",
+      "bengali": "এখন পানি খাও, তারপর ট্রেন করো।",
+      "transliteration": "Eh nun paani khao, tpor tra in koro.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Grab a timer, start clean.",
+      "bengali": "একটা টাইমার ধরো, পরিষ্কারভাবে শুরু করো।",
+      "transliteration": "Ekti TAIMAR dhoro, parishkar bhabe shuru koro.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Form first, speed second, always.",
+      "bengali": "ফর্ম আগে, স্পিড পরে, সবসময়।",
+      "transliteration": "Form age, speed pore, shob somoy.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Exhale as you push up.",
+      "bengali": "উঠানোর সময় শ্বাস ছাড়ো।",
+      "transliteration": "Ut hano r somoy shash charo.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Keep your eyes on the ball.",
+      "bengali": "বলটার দিকে চোখ রাখো।",
+      "transliteration": "Bol tar dike chok rakho.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Slow steps, strong knees, good.",
+      "bengali": "ধীরে পা ফেলো, শক্ত হাঁটু, ভালো।",
+      "transliteration": "Dh i re paa felao, shokto hatu, bhalo.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Shake it out, then go again.",
+      "bengali": "একটু নাড়িয়ে নাও, তারপর আবার যাও।",
+      "transliteration": "Ektu naadiye nao, tarpor abar jao.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Hi, can we talk for five minutes?",
+      "bengali": "হাই, তুমি কি পাঁচ মিনিট কথা বলতে পারবে?",
+      "transliteration": "Hai, tumi ki PAANCH MINIT kotha bolte PARBE?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I just called, please check your phone.",
+      "bengali": "আমি এখনই কল করেছি, দয়া করে তোমার ফোন চেক করো।",
+      "transliteration": "Ami ekhuni KOL korechi, daya kore tomar PHON chEKO.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Can you send a quick text now?",
+      "bengali": "তুমি কি এখন একটা ছোট মেসেজ পাঠাতে পারবে?",
+      "transliteration": "Tumi ki ekhon ekta chhoto MESAJ pathate PARBE?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Sorry, I lost signal, what did you say?",
+      "bengali": "দুঃখিত, সিগন্যাল হারিয়ে গেছে, তুমি কী বললে?",
+      "transliteration": "Dukkhoit, SIGNal hariye geche, tumi ki BOLAle?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Please save my number, I’m calling again.",
+      "bengali": "দয়া করে আমার নম্বরটা সেভ করো, আমি আবার কল করছি।",
+      "transliteration": "Daya kore amar NUMbor-ta SEV koro, ami abar KOL korchi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I can talk after 3 pm, is that okay?",
+      "bengali": "আমি বিকেল তিনটার পরে কথা বলতে পারব, এটা কি ঠিক আছে?",
+      "transliteration": "Ami bikel tin-tar PORE kotha bolte PARBO, eta ki thik AACHE?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Your message came, thank you so much.",
+      "bengali": "তোমার মেসেজটা পেলাম, অনেক ধন্যবাদ।",
+      "transliteration": "Tomar MESAJ-ta pelam, onek dhonnobad.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Gratitude first, even for tiny things.",
+      "bengali": "কৃতজ্ঞতা আগে, ছোট জিনিস হলেও।",
+      "transliteration": "kritjgnoTA agh e, CHHOtO jinish o bhol e",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Let your day be softer, not perfect.",
+      "bengali": "দিনটা নরম হোক, নিখুঁত না হলেও।",
+      "transliteration": "din Ta nORom hok, NIKhUto na holeo",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Move your body, just to feel alive.",
+      "bengali": "শরীরটা নড়ান, বেঁচে থাকার অনুভূতির জন্য।",
+      "transliteration": "SHOriir ta NOraN, bEnche THAkar anubhUtir jonne",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Choose a kinder headline for yourself.",
+      "bengali": "নিজের জন্য একটা আরও দয়ালু গল্প ভাবুন।",
+      "transliteration": "nijer jonne ekTu aro DoyALU golpo bhABun",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "When stuck, restart with one sentence.",
+      "bengali": "আটকে গেলে একটাই বাক্য দিয়ে আবার শুরু করুন।",
+      "transliteration": "atke gele ekiTA BAKyo diye abar SHuru korun",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Ask, what’s one thing I can fix?",
+      "bengali": "বলুন, আমি কোন একটা জিনিস ঠিক করতে পারি?",
+      "transliteration": "bolun, ami kon eakaTA jInish TIK korte par i",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Keep your promises to your breath.",
+      "bengali": "শ্বাসের সাথেও প্রতিশ্রুতি রাখুন।",
+      "transliteration": "SHOas er SHatheo protishrUti raakHun",
+      "category": "Positive Life",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Keep your mind and body aligned.",
+      "bengali": "মনের সাথে শরীরকে মিল রেখে চলুন।",
+      "transliteration": "MonER sathe SHORIR-ke miL rekhe cholun.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Swap pressure for steady breathing today.",
+      "bengali": "চাপ কমিয়ে আজ স্থির শ্বাস নিন।",
+      "transliteration": "ChAP komei aj SHOSTIR SHASH nin.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Answer in layers, not all at once.",
+      "bengali": "একসাথে সব না, ধাপে ধাপে উত্তর দিন।",
+      "transliteration": "Eksathe sob na, dhap-e dhap-e utor din.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Mix seriousness with a softer tone.",
+      "bengali": "গম্ভীরতা রাখুন, কিন্তু টোনটা নরম রাখুন।",
+      "transliteration": "GOMBHIRota rakhun, kintu TON-ta normo rakhun.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Let action and reflection share the day.",
+      "bengali": "কাজ আর ভেবে দেখা, দুটোই দিন জুড়ে রাখুন।",
+      "transliteration": "Kaj ar bhEbe dekha, dUto-i din jure rakhun.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Do one thing gently, then reset.",
+      "bengali": "একটা কাজ করুন ধীরে, তারপর রিসেট নিন।",
+      "transliteration": "EkTa kaj korun Dhire, tarpor riset nin.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Balance responsibility with genuine enjoyment.",
+      "bengali": "দায়িত্ব সামলান, সাথে আনন্দটাও রাখুন।",
+      "transliteration": "DaiYittO samLAn, sathe anondoTaO rakhun.",
+      "category": "Balance",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I return to kindness, again and again.",
+      "bengali": "আমি আবার, আবার দয়ায় ফিরে যাই।",
+      "transliteration": "Ami abar abar daoyay phire yai.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I speak slowly to my nervous system.",
+      "bengali": "আমি ধীরে ধীরে নিজের স্নায়ুতন্ত্রকে কথা বলি।",
+      "transliteration": "Ami dhire dhire nijer snoayutontroke kotha boli.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "My inner world can be safe and quiet.",
+      "bengali": "আমার ভেতরের দুনিয়া নিরাপদ আর শান্ত হতে পারে।",
+      "transliteration": "Amar bhitore r duniya nirapod ar shanto hote pare.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I let tension drain out of me.",
+      "bengali": "আমি টান টানভাবটা শরীর থেকে বেরিয়ে যেতে দিই।",
+      "transliteration": "Ami taan taan bhabta shorir theke beriye jete dii.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "One calm choice beats ten restless thoughts.",
+      "bengali": "একটা শান্ত সিদ্ধান্ত, দশটা অস্থির চিন্তার চেয়ে ভালো।",
+      "transliteration": "Eakta shant nirnoy, dosh ta oshthir chintar cheye bhalo.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I don't need to solve everything right now.",
+      "bengali": "এখনই সবকিছু সমাধান করতে আমার দরকার নেই।",
+      "transliteration": "Ekhoni sob kichu somadhan korte amar dorokhar nei.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "I give my mind a gentle boundary.",
+      "bengali": "আমি আমার মাথাকে একটা নরম সীমা দিয়ে রাখি।",
+      "transliteration": "Ami amar mathake ekta normo sima diye rakhi.",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Do you have non smoking rooms?",
+      "bengali": "আপনাদের কি নন স্মোকিং রুম আছে?",
+      "transliteration": "Apna der ki non SMOH-king rum ache?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Is there a room near the elevator?",
+      "bengali": "ইলেভেটরের কাছাকাছি রুম আছে কি?",
+      "transliteration": "ilEvetor-er KACH-KACH i rum ache ki?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Can I get a wake up call?",
+      "bengali": "আমি কি একটা ওয়েক আপ কল পেতে পারি?",
+      "transliteration": "Ami ki ekta WEK ap kol pete pari?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Where is the front desk, please?",
+      "bengali": "ফ্রন্ট ডেস্কটা কোথায়, দয়া করে বলবেন?",
+      "transliteration": "front DESK-ta KOTHAy, daya kore bolben?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Can I request a quiet night plan?",
+      "bengali": "আমি কি শান্ত রাতের জন্য ব্যবস্থা চাইতে পারি?",
+      "transliteration": "Ami ki SHANTO raater jonno BYA-ba mosite chai-te pari?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "Do you offer breakfast to go?",
+      "bengali": "ব্রেকফাস্ট টু গো দেন কি?",
+      "transliteration": "BREK-fast tu GO deen ki?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T14:09:03.804125"
+    },
+    {
+      "english": "What’s the Wi Fi limit per day?",
+      "bengali": "প্রতিদিন Wi ফাইয়ের সীমা কত?",
+      "transliteration": "protিদিন Wi FAI-er SIMA koto?",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-13T14:09:03.804125"
     }
   ],
-  "last_updated": "2026-12-12T15:22:54.059059"
+  "last_updated": "2026-12-13T14:09:03.804125"
 }
