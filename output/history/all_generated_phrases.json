@@ -30151,7 +30151,399 @@
       "transliteration": "I-meel-e ro-soed dite par-ben?",
       "category": "Shopping & Prices",
       "generated_at": "2026-12-14T15:19:19.324078"
+    },
+    {
+      "english": "Hope, I'm here for you.",
+      "bengali": "আশা, আমি তোমার পাশে আছি।",
+      "transliteration": "ASHA, ami tomar pashe achi.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I choose hope after that hard call.",
+      "bengali": "ওই কঠিন কলের পর আমি আশা বেছে নিই।",
+      "transliteration": "Oi kothin kol er por ami asha bèshe ni.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Hope reminds me I can restart.",
+      "bengali": "আশা আমাকে মনে করিয়ে দেয়, আমি আবার শুরু করতে পারি।",
+      "transliteration": "ASHA amake mone koriçe dey, ami abar shuru korte pari.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Today, I water hope with small acts.",
+      "bengali": "আজ, আমি ছোট কাজে আশা জাগিয়ে রাখি।",
+      "transliteration": "Aaj, ami shoto kaaje asha jagiye rakhi.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "My hope listens, even in silence.",
+      "bengali": "নীরবতাতেও আমার আশা শুনতে পায়।",
+      "transliteration": "Nirobotateo amar asha shunte pay.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I trust hope when plans change suddenly.",
+      "bengali": "হঠাৎ পরিকল্পনা বদলালেও আমি আশা বিশ্বাস করি।",
+      "transliteration": "Hotat porikōna bodlaeo ami asha bishèsh kori.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Hope makes room for better news.",
+      "bengali": "আশা আরও ভালো খবরের জায়গা করে দেয়।",
+      "transliteration": "ASHA aro valo khobor er jayga kore dey.",
+      "category": "Hope",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "What do you aim to change, really?",
+      "bengali": "আপনি সত্যি কী পরিবর্তন করতে চান, আসলে?",
+      "transliteration": "Apni SATTI ki pariborton korte chan, asole?",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I’m doing this for a clear outcome.",
+      "bengali": "আমি এটা করছি, একটা স্পষ্ট ফলাফলের জন্য।",
+      "transliteration": "Ami ETO korchi, ekta SPOSHTO falafoler jonno.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "This helps me stay on purpose.",
+      "bengali": "এটা আমাকে উদ্দেশ্যে ঠিক রাখতে সাহায্য করে।",
+      "transliteration": "Eta amake UDDESHO-te thik rakhte shohay kore.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I want my effort to land somewhere.",
+      "bengali": "আমি চাই আমার চেষ্টা যেন কোথাও গিয়ে লাগে।",
+      "transliteration": "Ami chai amar chesta jeno KOTHাও gie lage.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Why this, instead of something easier?",
+      "bengali": "কেন এটা, সহজ কিছুর বদলে?",
+      "transliteration": "Keno eta, SOJO kichur bodole?",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Let’s choose actions we can stand behind.",
+      "bengali": "চলো এমন কাজ বাছাই করি, যার পক্ষে দাঁড়ানো যায়।",
+      "transliteration": "Cholo emon kaj bachai kori, jor pOKKHE dariye jaoya jay.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I’m chasing meaning, not just progress.",
+      "bengali": "আমি শুধু অগ্রগতি না, মানে খুঁজছি।",
+      "transliteration": "Ami shudhu ogragoti na, MANE khujhchhi.",
+      "category": "Purpose",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I want to deposit cash today, please.",
+      "bengali": "আমি আজ ক্যাশ জমা দিতে চাই, প্লিজ।",
+      "transliteration": "Ami Aaj KAESH Joma dite CHAI, pliz.",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Can you help me with wire transfer?",
+      "bengali": "ওয়্যার ট্রান্সফারে আপনি কি সাহায্য করবেন?",
+      "transliteration": "O-yar TRANsFARe apni ki SHAHAJ korben?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "My transfer keeps failing, what now?",
+      "bengali": "আমার ট্রান্সফার বারবার ফেইল হচ্ছে, এখন কী করব?",
+      "transliteration": "Amar TRANsFAAR bar bar FAIL HOchhe, ekhon ki korbo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "How do I set up bank alerts?",
+      "bengali": "ব্যাংক এলার্ট কীভাবে সেট করব?",
+      "transliteration": "Baenk ELaaRT ki bhabe SET korbo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Can I request a cheque book here?",
+      "bengali": "আমি কি এখানে চেক বই চাইতে পারি?",
+      "transliteration": "Ami ki ekhane CHEK boi CHaite pari?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Where can I apply for a credit card?",
+      "bengali": "ক্রেডিট কার্ডের জন্য আমি কোথায় আবেদন করব?",
+      "transliteration": "kreDIT KAARD-er jonno ami kothay aabedon korbo?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Is there a fee for cash deposit receipts?",
+      "bengali": "ক্যাশ ডিপোজিটের রসিদের জন্য কি কোনো ফি আছে?",
+      "transliteration": "KAESH di-PO-zi- ter RO-si- der jonno ki kono fee ache?",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Knowledge begins with noticing patterns.",
+      "bengali": "জ্ঞান শুরু হয় প্যাটার্ন খেয়াল করা দিয়ে।",
+      "transliteration": "JÑAAN SHURU HOYE PATARN KHEYAAL KORA DIYE",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Say what you know, then pause.",
+      "bengali": "যা জানো বলো, তারপর একটু থেমে শোনো।",
+      "transliteration": "YA JAANO BOLO, TARPAR EKTU THEME SHONO",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Learn slowly, but stay consistent.",
+      "bengali": "ধীরে শিখো, কিন্তু নিয়মিত থাকো।",
+      "transliteration": "DHIRE SHIKHO, KINTU NIYOMITO THAKO",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Pick one question, find sources.",
+      "bengali": "একটা নির্দিষ্ট প্রশ্ন বেছে নাও, তারপর উৎস খোঁজো।",
+      "transliteration": "EKTA NIRDHARITO PRASHNO BECHE NAAO, TARPAR OOTS KHONJO",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Keep a doubt journal, quietly.",
+      "bengali": "নীরবে একটা সন্দেহ খাতায় লিখে রাখো।",
+      "transliteration": "NIIRBE EKTA SHONDEKHAATAY LIKHE RAKHO",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "When stuck, change the example.",
+      "bengali": "আটকে গেলে, আরেকটা উদাহরণ ধরো।",
+      "transliteration": "ATKE GELE, AAREKTA UD AAHARON DHARO",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Use knowledge to help, not show.",
+      "bengali": "জ্ঞান দিয়ে সাহায্য করো, দেখানোর জন্য নয়।",
+      "transliteration": "JÑAAN DIYE SHAHOJJO KORO, DEKHANOER JONNO NAY",
+      "category": "Wisdom",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Where should I put the mail?",
+      "bengali": "চিঠিপত্রটা কোথায় রাখবো, বলো তো?",
+      "transliteration": "chitipotraṭā kothāy rākbo, bolo to?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I just swept the living room.",
+      "bengali": "আমি তো বসার ঘরটা ঝাড়ু দিয়েছি।",
+      "transliteration": "āmi to bosār ghoṟṭā jhāṛu diyechi.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Can you turn down the thermostat?",
+      "bengali": "তাপ নিয়ন্ত্রণটা একটু কমিয়ে দেবে?",
+      "transliteration": "tāp niẏontraṇṭā ekṭu komiye debe?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "My dad and I watch the news.",
+      "bengali": "আমার বাবা আর আমি একসাথে খবর দেখি।",
+      "transliteration": "āmār baba āra āmi ekshathe khobor dekhi.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Let’s water the plants before dinner.",
+      "bengali": "রাতের খাবারের আগে গাছগুলোর পানি দিই চল।",
+      "transliteration": "rāter khabarer āge gāchgulor pāni dii chol.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "The hallway smells like fresh soap.",
+      "bengali": "বলার ঘ্রাণে হলওয়েটা যেন নতুন সাবানের মতো।",
+      "transliteration": "balar ghraāṇe halloẏeṭā jeno notun sabon-er moto.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Please hang the towel on the hook.",
+      "bengali": "তোয়ালেটা হুকের ওপর ঝুলিয়ে দাও।",
+      "transliteration": "toẏāletā huke-er Opor jhuliye dāo.",
+      "category": "Family & Home",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Hi, thanks for meeting me today.",
+      "bengali": "হাই, আজকে আমার সাথে দেখা করার জন্য ধন্যবাদ।",
+      "transliteration": "Hi, Aajke amar sathe dekhar jonno DHONNOBAD.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Hello, I’m glad we crossed paths.",
+      "bengali": "হ্যালো, আমরা যে একে অপরের সাথে দেখা করলাম, ভালো লাগছে।",
+      "transliteration": "Hello, amra je eke oporer sathe dekhlam, bhalo LAAGCHE.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Nice to meet you, please come in.",
+      "bengali": "আপনার সাথে দেখা হয়ে ভালো লাগলো, অনুগ্রহ করে ভেতরে আসুন।",
+      "transliteration": "Aponar sathe dekha hoye bhalo LAAGLO, ONUGGHOTopebhore EShun.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Good afternoon, how’s everything going?",
+      "bengali": "শুভ অপরাহ্ন, সবকিছু কেমন চলছে?",
+      "transliteration": "Shubho Oporahn, shob kichu kemon CHOLCHE?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Are you new here, by any chance?",
+      "bengali": "আপনি কি এখানে নতুন, একটু কি?",
+      "transliteration": "Aapni ki ekhane NOBIN, ektu ki?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Let’s take a moment to talk.",
+      "bengali": "চলুন, একটু সময় নিয়ে কথা বলি।",
+      "transliteration": "Cholun, ektu shomoy niye KOTHA BOLI.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "May I ask your name, please?",
+      "bengali": "আমি কি আপনার নাম জানতে পারি, অনুগ্রহ করে?",
+      "transliteration": "Ami ki aponar naam JANTE PARTI, ONUGGHOpe?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "You didn’t have to, and I noticed.",
+      "bengali": "তুমি এটা করতে বাধ্য ছিলে না, আমি দেখেছি।",
+      "transliteration": "Tumi Ete korte badhyo chile na, ami dekhechi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Can I help you feel a bit lighter?",
+      "bengali": "আমি কি তোমাকে একটু হালকা লাগাতে সাহায্য করতে পারি?",
+      "transliteration": "Ami ki tomake ektu halka lagate sahajjo korte pari?",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Let me take that burden off you.",
+      "bengali": "আমি তোমার এই বোঝাটা কমিয়ে দিতে দিই।",
+      "transliteration": "Ami tomaar ei bojhaataa komiye dite dei.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I’m proud of your gentle heart.",
+      "bengali": "তোমার মায়ামাখা মনটার জন্য আমি গর্বিত।",
+      "transliteration": "Tomaar mayaa-maakha monটার jonno ami gorbito.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "Warm words can change everything, thank you.",
+      "bengali": "তোমার উষ্ণ কথাগুলো সবকিছু বদলে দেয়, ধন্যবাদ।",
+      "transliteration": "Tomaar ushno kothagulo shob kichu bodle dey, dhonnobad.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I appreciate your kindness more than you know.",
+      "bengali": "তুমি যতটা ভাবো, তার চেয়ে বেশি তোমার দয়াটা আমি বুঝি।",
+      "transliteration": "Tumi joto-ta bhab o, taar cheye beshi tomar dayata ami bujhi.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I’ll cover for you this time.",
+      "bengali": "এইবার আমি তোমার দায়িত্বটা সামলে নেব।",
+      "transliteration": "Eibar ami tomar dayitto ta samle nebo.",
+      "category": "Kindness",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I try homemade mango yogurt sometimes.",
+      "bengali": "আমি কখনও কখনও ঘরে তৈরি আমের দই বানাই।",
+      "transliteration": "Ami KINkhuNO KINkhuNO ghore TAIri AM-er doi BAni.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I ride the train just to read.",
+      "bengali": "আমি ট্রেনে চড়ে শুধু পড়ার জন্য যাই।",
+      "transliteration": "Ami TREN-e CHORe SHUjU porar JONno jaai.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I keep a small seed collection.",
+      "bengali": "আমি ছোট করে বীজ সংগ্রহ করে রাখি।",
+      "transliteration": "Ami CHOTTe kore BOIj SONGroh kore rAakhi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I clean my sneakers, step by step.",
+      "bengali": "আমি ধাপে ধাপে আমার স্নিকার পরিষ্কার করি।",
+      "transliteration": "Ami DHApe DHApe amar sneakers proSHAAr Kori.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I cook with whatever veggies look fresh.",
+      "bengali": "যে সবজি তাজা দেখায়, সেগুলো দিয়েই আমি রান্না করি।",
+      "transliteration": "Je shobji TAJA deKHAY, segulo diyei ami raNNAa kori.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I practice a new recipe on weekends.",
+      "bengali": "সপ্তাহান্তে আমি একটা নতুন রেসিপি অনুশীলন করি।",
+      "transliteration": "SOPtaahaNT-e ami ekTA na tun resepI ONoSHILon kori.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T20:01:49.553693"
+    },
+    {
+      "english": "I sketch receipts and random doodles.",
+      "bengali": "আমি রসিদ আর এলোমেলো ডুডল আঁকি।",
+      "transliteration": "Ami ROSid aar ELOmelo doodle ANki.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-15T20:01:49.553693"
     }
   ],
-  "last_updated": "2026-12-14T15:19:19.324078"
+  "last_updated": "2026-12-15T20:01:49.553693"
 }
