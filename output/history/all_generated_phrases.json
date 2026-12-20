@@ -32503,7 +32503,399 @@
       "transliteration": "Ami SHOHAYO chai, tarpor-o lege thaaki.",
       "category": "Perseverance",
       "generated_at": "2026-12-19T05:56:56.351106"
+    },
+    {
+      "english": "Do you have a breakfast sandwich today?",
+      "bengali": "আজ কি ব্রেকফাস্ট স্যান্ডউইচ আছে?",
+      "transliteration": "Aaj ki brekFAST SANdwich ache?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "What pastries are best with coffee?",
+      "bengali": "কফির সাথে কোন পেস্ট্রি ভালো মানায়?",
+      "transliteration": "Kofir sathe KON PEStri bhalo maanay?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Can I warm this up, please?",
+      "bengali": "এটা একটু গরম করে দিতে পারবেন?",
+      "transliteration": "Eta ekTu gORom kore dite parben?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Do you have almond milk for lattes?",
+      "bengali": "লাটেতে কি বাদাম দুধ পাওয়া যায়?",
+      "transliteration": "Laate te ki BAadam duDh paaowa jaay?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Is the sourdough bread available?",
+      "bengali": "সাওরডো ব্রেড কি আছে?",
+      "transliteration": "SOORdoo bred ki ache?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Can I get a small sampler of cakes?",
+      "bengali": "আপনি কি ছোট করে কেকের স্যাম্পলার দিতে পারেন?",
+      "transliteration": "Apni ki chHOTo kore keker SAamplar dite paren?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Do you bake without eggs in desserts?",
+      "bengali": "ডেজার্টে কি ডিম ছাড়া বানান?",
+      "transliteration": "deZARte ki dIM chhara banaan?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Notice the moment, then exhale.",
+      "bengali": "মুহূর্তটা লক্ষ্য করো, তারপর একবার নিঃশ্বাস ছাড়ো।",
+      "transliteration": "muhurtto ta lojjo koro, tarpor ekbar niḥshash charo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I hear my mind talking, gently.",
+      "bengali": "আমি আমার মনকে আলতো করে কথা বলতে শুনি।",
+      "transliteration": "ami amar mon ke aloto kore kotha bolte shuni",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Let sound arrive, let it leave.",
+      "bengali": "শব্দটা এসে পৌঁছাক, আবার চলে যাক।",
+      "transliteration": "shobdota eshe pourochuk, abar chole jak",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Pause. Feel your breath’s pace.",
+      "bengali": "থামো। তোমার শ্বাসের গতি অনুভব করো।",
+      "transliteration": "thamo. tomar shash-er goti onubhob koro",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Soften your grip on the problem.",
+      "bengali": "সমস্যাটার ওপর শক্ত করে ধরা ছেড়ে দাও।",
+      "transliteration": "somaṭar upor shokt kore dhora chhe dao",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I can be here, even anxious.",
+      "bengali": "আমি অস্থির হলেও এখানে থাকতে পারি।",
+      "transliteration": "ami ashthir holeo ekhane thakte pari",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Breathe, and choose one small next step.",
+      "bengali": "একবার শ্বাস নাও, আর একটা ছোট পরের পদক্ষেপ বেছে নাও।",
+      "transliteration": "ekbar shash nao, ar ekṭa chhoṭo porer podokhep beche nao",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I journal, then make tea.",
+      "bengali": "আমি ডায়েরি লিখি, তারপর চা বানাই।",
+      "transliteration": "Ami DIA-ri likhi, TOMBOR CHA BA-nai.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I try weekend gardening experiments.",
+      "bengali": "আমি সপ্তাহান্তে বাগানে ছোট ছোট পরীক্ষা করি।",
+      "transliteration": "Ami SHAPTAM-te ba-ga-ne CHOTo CHOTo PRI-kha kori.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I knit a few cozy rows.",
+      "bengali": "আমি কয়েকটা আরামদায়ক সেলাই করে নেই।",
+      "transliteration": "Ami KEI-khaNa ARAM-dayak se-LAI kore NEI.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I watch sunrise, quietly, on purpose.",
+      "bengali": "ইচ্ছা করে চুপচাপ সূর্যোদয় দেখি।",
+      "transliteration": "ICkha kore CHUP-chaap SUR-jo-doy de-khi.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I practice shadowboxing for five minutes.",
+      "bengali": "আমি পাঁচ মিনিট শ্যাডো বক্সিং করি।",
+      "transliteration": "Ami paanch MINiT SHAD-o BOX-ing kori.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I listen to audiobooks while walking.",
+      "bengali": "হেঁটে যাওয়ার সময় আমি অডিওবুক শুনি।",
+      "transliteration": "HEN-te jao-ar SHOMoy ami AO-dyo-buk SHU-ni.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I cook rice with extra herbs.",
+      "bengali": "আমি ভাত রান্না করি, বাড়তি হার্বস দিয়ে।",
+      "transliteration": "Ami VAAT ran-na kore, BAAd-ti HARBS diye.",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "You don’t have to do it alone.",
+      "bengali": "তুমি একা এটা করতে হবে না,",
+      "transliteration": "tumi EKA eTA korte hobe na,",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I’ll cover it, please don’t worry.",
+      "bengali": "আমি করে দেব, দয়া করে চিন্তা কোরো না,",
+      "transliteration": "ami kore debo, daYa kore chinta koro na,",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "That was a generous heart move.",
+      "bengali": "ওটা ছিল সত্যি দয়ালু একটা কাজ,",
+      "transliteration": "oTA chilo sotyi daYALu ekTa kaj,",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Come with me, I’ll guide you.",
+      "bengali": "চলো, আমার সাথে চল, আমি দেখিয়ে দেব,",
+      "transliteration": "cholo, amar sathe chol, ami dekhiye debo,",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Here, I brought extra just in case.",
+      "bengali": "নাও, এদের বাড়তি করে এনেছি, যদি লাগে,",
+      "transliteration": "nao, eder baRiTi kore enechi, jodi lage,",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I’m listening, tell me what’s up.",
+      "bengali": "আমি শুনছি, বলো কী হয়েছে,",
+      "transliteration": "ami shunchi, bolo ki hoyeche,",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "No blame, we’ll fix it together.",
+      "bengali": "দোষ দেব না, আমরা একসাথে ঠিক করব,",
+      "transliteration": "dosho debo na, amra ek sathe thik korbo,",
+      "category": "Kindness",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Stay curious, not perfectly right.",
+      "bengali": "জানতে চাই, কিন্তু সবসময় একদম ঠিক হতে হবে না।",
+      "transliteration": "Jante chai, kintu shobshomoy ekdom thik hote hobe na.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Ask, then try the simplest experiment.",
+      "bengali": "প্রশ্ন করো, তারপর সবচেয়ে সহজ একটা পরীক্ষা করে দেখো।",
+      "transliteration": "Proshno koro, tarpor shobcheye shojjo ekta porikkha kore dekho.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Trade one opinion for one fact.",
+      "bengali": "একটা মতামতের বদলে একটা প্রমাণিত সত্য নাও।",
+      "transliteration": "Ekta motamoter bodole ekta probashito shottyo nao.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "When reading, notice what you assumed.",
+      "bengali": "পড়ার সময় দেখো তুমি কোনটা ধরে নিয়েছ।",
+      "transliteration": "Porar shomoy dekho tumi konzta dhore niyechho.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Turn confusion into a concrete question.",
+      "bengali": "বিভ্রান্তিটাকে একটা নির্দিষ্ট প্রশ্ন বানাও।",
+      "transliteration": "Biporjosto-ke ekta nirdishto proshno banau.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Ask, what would change my mind?",
+      "bengali": "বল তো, কোন তথ্য পেলে আমার মত বদলাবে?",
+      "transliteration": "Bol to, kon tthokko pele amar mot bodlabe?",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Keep learning from mistakes, calmly.",
+      "bengali": "ভুল হলে শান্তভাবে সেখান থেকেই শেখো।",
+      "transliteration": "Bhul hole shaanto bhabe shekho sekhan thekei.",
+      "category": "Wisdom",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I do this for a reason.",
+      "bengali": "আমি এটা করি একটা কারণে।",
+      "transliteration": "AMI ETA KORI EKTU KARNAY",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "What purpose does this serve me?",
+      "bengali": "এটা আমার কী উদ্দেশ্য পূরণ করে?",
+      "transliteration": "ETA AMAR KI UDDESHYO PURON KORE",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I’m choosing intent over convenience.",
+      "bengali": "আমি সুবিধার চেয়ে উদ্দেশ্য বেছে নিচ্ছি।",
+      "transliteration": "AMI SUVIDHAR CHEYE UDDESHYO BECHE NICCHI",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "This action has a clear aim.",
+      "bengali": "এই কাজটার একটা স্পষ্ট লক্ষ্য আছে।",
+      "transliteration": "EI JAKTAR EKTA SPASHTO LOKKHO ACE",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Help me turn plans into purpose.",
+      "bengali": "আমাকে প্ল্যান থেকে উদ্দেশ্যে আনতে সাহায্য করো।",
+      "transliteration": "AMAKE PLAN THEKE UDDESHYE ANTE SAHAY KORO",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I’m committed to purposeful progress.",
+      "bengali": "আমি উদ্দেশ্যমূলক এগিয়ে যাওয়ার প্রতি প্রতিজ্ঞাবদ্ধ।",
+      "transliteration": "AMI UDDESHSHOMULOK EGEE JOWAR PROTI PRITIJJABADDHA",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "My purpose wakes up in action.",
+      "bengali": "আমার উদ্দেশ্য কাজের মধ্যেই জেগে ওঠে।",
+      "transliteration": "AMAR UDDESHYO KAJER MODDHEYI JEGE OTHE",
+      "category": "Purpose",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Hope, I’m doing my best today.",
+      "bengali": "আশা, আজ আমি নিজের সেরাটা দিচ্ছি।",
+      "transliteration": "ASha, aaj ami nijer serata dicchi.",
+      "category": "Hope",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I text, then I let hope work.",
+      "bengali": "আমি মেসেজ দিই, তারপর আশা কাজ করতে দিই।",
+      "transliteration": "Ami message dei, tarpor ASha kaj korte dii.",
+      "category": "Hope",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Hope says, keep going, even tired.",
+      "bengali": "আশা বলে, ক্লান্ত হলেও এগিয়ে যাও।",
+      "transliteration": "ASha bole, klanto holeo egiye jao.",
+      "category": "Hope",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I choose one hopeful thought right now.",
+      "bengali": "আমি এখনই একটা আশাবাদী ভাব বেছে নিই।",
+      "transliteration": "Ami ekhon-i ekta ashobadi bhab bheshe ni.",
+      "category": "Hope",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Hope helps me ask for help.",
+      "bengali": "আশা আমাকে সাহায্য চাইতে শেখায়।",
+      "transliteration": "ASha amake sahajjo chaiti shekhay.",
+      "category": "Hope",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "When doubt knocks, hope opens the door.",
+      "bengali": "সন্দেহ কড়া নড়ে, আশা দরজা খুলে দেয়।",
+      "transliteration": "Shondheyo kora norde, ASha dorja khule dey.",
+      "category": "Hope",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Hope keeps my plans flexible.",
+      "bengali": "আশা আমার পরিকল্পনাকে নমনীয় রাখে।",
+      "transliteration": "ASha amar porikolponake nmoniyol rakhe.",
+      "category": "Hope",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I m cleaning the kitchen sink.",
+      "bengali": "আমি রান্নাঘরের সিঙ্কটা পরিষ্কার করছি।",
+      "transliteration": "Ami rannaghorer sink-ta poRishkaar korchi",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Let s set the table together.",
+      "bengali": "চলো একসাথে টেবিলটা সাজাই।",
+      "transliteration": "Cholo ekshothe tebil-ta sajai",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "Did you feed the cat already?",
+      "bengali": "তুমি কি আগেই বিড়ালকে খাবার দিয়েছ?",
+      "transliteration": "Tumi ki agey biRaal-ke khaabar diyechh?",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "My mom smells the food, first.",
+      "bengali": "আমার মা আগে খাবারটা গন্ধ নেন।",
+      "transliteration": "Amar maa agge khaabar-ta gondh nen",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "We need fresh towels for guests.",
+      "bengali": "অতিথিদের জন্য আমাদের নতুন তোয়ালে দরকার।",
+      "transliteration": "Othithider jonno amader notun towale dorkar",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "I m putting leftovers in the fridge.",
+      "bengali": "আমি বেঁচে যাওয়া খাবার ফ্রিজে রাখছি।",
+      "transliteration": "Ami beNche jaoya khaabar frij-e rakhchhi",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T05:55:39.038558"
+    },
+    {
+      "english": "The couch needs a quick vacuum.",
+      "bengali": "সোফাটার একটু ভ্যাকুয়াম দরকার।",
+      "transliteration": "Sofaar ekTu vakyuum dorkar",
+      "category": "Family & Home",
+      "generated_at": "2026-12-20T05:55:39.038558"
     }
   ],
-  "last_updated": "2026-12-19T05:56:56.351106"
+  "last_updated": "2026-12-20T05:55:39.038558"
 }
