@@ -34071,7 +34071,399 @@
       "transliteration": "Bishraam-o porikolponaar ongsho.",
       "category": "Balance",
       "generated_at": "2026-12-23T06:55:34.165615"
+    },
+    {
+      "english": "Talk less, start moving anyway",
+      "bengali": "কম কথা, তবু চলতে শুরু করুন",
+      "transliteration": "Kom kotha, tabu cholete shuru korun",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Choose one habit, do it daily",
+      "bengali": "একটা অভ্যাস বেছে নিন, প্রতিদিন করুন",
+      "transliteration": "Ekta obhab bChEne nin, protidin korun",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Set a timer, then just begin",
+      "bengali": "টাইমার সেট করুন, তারপর শুরু করুন",
+      "transliteration": "Taimer set korun, tarpor shuru korun",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Send one small message of progress",
+      "bengali": "প্রগতি নিয়ে একটা ছোট বার্তা পাঠান",
+      "transliteration": "Progoti niye ekta chhoto bar pathan",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Make your goal visible today",
+      "bengali": "আজই আপনার লক্ষ্যটা চোখে রাখুন",
+      "transliteration": "Aj ei apnar golota chokhe rakhun",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Keep a gratitude note, not a guilt note",
+      "bengali": "দুঃখ নয়, কৃতজ্ঞতার একটা নোট রাখুন",
+      "transliteration": "DukkhO noy, kritoggotar ekta not rakhun",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Use music to flip your focus",
+      "bengali": "মনোযোগ বদলাতে গান ব্যবহার করুন",
+      "transliteration": "MonOJoggO bodlAte gaan byabohar korun",
+      "category": "Motivation",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Begin again, even with messy days",
+      "bengali": "মিশে থাকা দিনেও আবার শুরু করুন",
+      "transliteration": "mish-e thaka din-eo abar shuru korun",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Ask for help before you sink",
+      "bengali": "ডুবার আগেই সাহায্য চাইুন",
+      "transliteration": "dub-ar agei shohayota chayun",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Let sunlight touch your face today",
+      "bengali": "আজ একটু রোদ আপনার মুখে লাগুক",
+      "transliteration": "ajktu rod apnar mukhe laguk",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Choose one boundary, then rest guilt-free",
+      "bengali": "একটা সীমা ঠিক করুন, তারপর অপরাধবোধ ছাড়ুন",
+      "transliteration": "ekta sima thik korun, tarpor oporadh-bodh charun",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Speak to yourself like a friend",
+      "bengali": "নিজের সাথে একজন বন্ধুর মতো কথা বলুন",
+      "transliteration": "nij-er sathe ekjon bondhur moto kotha bolun",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Keep moving, even in tiny steps",
+      "bengali": "খুব ছোট ধাপেও এগিয়ে যান",
+      "transliteration": "khub choto dhapeo egie jaan",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Turn worry into one doable action",
+      "bengali": "দুশ্চিন্তাকে এক কাজে নামান",
+      "transliteration": "dushchintake ek kaaje naman",
+      "category": "Positive Life",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Just tell me the shortcut, bro.",
+      "bengali": "শর্টকাটটা বল তো, ভাই।",
+      "transliteration": "Shortkat-ta bol to, bhai.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "This tea shop is the move.",
+      "bengali": "এই চা দোকানটা তো জোস।",
+      "transliteration": "Ei cha dokaan-ta to jos.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Do you know where to park?",
+      "bengali": "পার্ক কোথায় দিবে জানেন?",
+      "transliteration": "Park kothay dibé jaanen?",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Bhai, that shop is closed today.",
+      "bengali": "ভাই, ওই দোকানটা আজ বন্ধ।",
+      "transliteration": "Bhai, oi dokaan-ta aaj bondh.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Give me one moment, please.",
+      "bengali": "একটু মূহূর্ত দাও, প্লিজ।",
+      "transliteration": "Ektu mohurt dao, pliz.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I need cash, not card.",
+      "bengali": "ক্যাশ লাগবে, কার্ড না।",
+      "transliteration": "Cash laagbe, kaard na.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Don’t rush, we’re early.",
+      "bengali": "তাড়াহুড়ো করো না, আমরা আগে আছি।",
+      "transliteration": "Tara-huro kor-o na, amra age achhi.",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I need this approved today, please.",
+      "bengali": "আমার আজই এটা অনুমোদন দরকার, প্লিজ।",
+      "transliteration": "Amar Aaj-i E-ta anumodan dar-kar, pliz.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Can you confirm receipt of this?",
+      "bengali": "আপনি কি এটা পেয়েছেন কনফার্ম করবেন?",
+      "transliteration": "Aapni ki E-ta peyechhen kon-farm korben?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Let’s prepare for tomorrow’s meeting.",
+      "bengali": "চলুন আগামীকালের মিটিংয়ের জন্য প্রস্তুতি নেই।",
+      "transliteration": "Chalun agam-i kal-er mi-ting-er jon-no probash-ti ni.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Please print three copies for me.",
+      "bengali": "আমার জন্য দয়া করে তিন কপি প্রিন্ট করুন।",
+      "transliteration": "Amar jon-no da-ya kore tin pi-kopi print kor-un.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Who covers you when you’re out?",
+      "bengali": "আপনি না থাকলে কে আপনাকে কাভার করে?",
+      "transliteration": "Aapni na thak-le ke aap-na-ke ka-var kore?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I’ll update you after standup.",
+      "bengali": "স্ট্যান্ডআপের পর আমি আপনাকে আপডেট দেব।",
+      "transliteration": "Stand-up-er por ami aap-na-ke update debo.",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Could we move this to next week?",
+      "bengali": "এটা কি আমরা আগামী সপ্তাহে সরাতে পারি?",
+      "transliteration": "E-ta ki a-ram-i agami shop-tahe sor-a-te pari?",
+      "category": "Work & Office",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Feel that stretch, nice and slow.",
+      "bengali": "ওই স্ট্রেচটা অনুভব করো, ধীরে আরাম করে।",
+      "transliteration": "Oi stretch-ta anubh hob, DHE-ree aaram kore.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Time for a quick mobility flow.",
+      "bengali": "চলো, দ্রুত মোবিলিটি ফ্লো করি।",
+      "transliteration": "Cholo, drUT-o mobility flo kori.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Brace your core before you lift.",
+      "bengali": "উঠানোর আগে কোরটা শক্ত করে নাও।",
+      "transliteration": "Uthano-r aage COR-ta SHOEK-te nao.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Squeeze the glutes, keep hips level.",
+      "bengali": "গ্লুটস চেপে ধরো, কোমর সমান রাখো।",
+      "transliteration": "Gluts che-pe dhoro, komor SHo-man rakho.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Light jog, then roll those shoulders.",
+      "bengali": "হালকা দৌড়াও, তারপর কাঁধগুলো ঘুরাও।",
+      "transliteration": "Halo-ka dourao, tarpor kandho-gulo GHURao.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Catch the ball with soft hands.",
+      "bengali": "নরম হাতে বলটা ধরো।",
+      "transliteration": "Norbom haate bol-ta dhoro.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Track form, not just your speed.",
+      "bengali": "শুধু স্পিড নয়, ফর্মের দিকে নজর রাখো।",
+      "transliteration": "Shudhu spid noy, FORM-er dike nojor rakho.",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I’m ready to stop replaying it.",
+      "bengali": "আমি এটা বারবার মাথায় চালানো বন্ধ করতে প্রস্তুত।",
+      "transliteration": "ami ETA barbar mathay CHALANO bondh korte PRESTUT",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Let it go, I’m done suffering.",
+      "bengali": "ছেড়ে দাও, আমি আর কষ্ট পাব না।",
+      "transliteration": "chhere dao, ami aar KOSTO pabo na",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I forgive you, but I choose rest.",
+      "bengali": "আমি তোমাকে ক্ষমা করি, কিন্তু আমি বিশ্রাম বেছে নিচ্ছি।",
+      "transliteration": "ami TOMAKE KHOMA KORI, kintu ami BISHROM beche NICCHI",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "No punishment from me, I mean it.",
+      "bengali": "আমার তরফ থেকে শাস্তি নয়, আমি সত্যিই বলছি।",
+      "transliteration": "amar TOROF theke SHASTI noy, ami SOTyi bolchi",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Thank you for coming back to us.",
+      "bengali": "আমাদের কাছে ফিরে আসার জন্য ধন্যবাদ।",
+      "transliteration": "amader KACHE phire ashAr jonno DHoNNobad",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I forgive you, keep talking kindly.",
+      "bengali": "আমি তোমাকে ক্ষমা করি, কথা বলো দয়াভরে।",
+      "transliteration": "ami TOMAKE KHOMA KORI, kotha bolO DOYAVORE",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I won’t bring this up again.",
+      "bengali": "আমি আর এটা তুলব না।",
+      "transliteration": "ami aar ETA tulb na",
+      "category": "Forgiveness",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Hi, I’m calling about tomorrow.",
+      "bengali": "হাই, আমি আগামীকাল নিয়ে ফোন করছি।",
+      "transliteration": "Hai, ami OM-i-gai-kal niye PHON-cho-chi.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Sorry, my phone was off earlier.",
+      "bengali": "দুঃখিত, আগে ফোনটা বন্ধ ছিল।",
+      "transliteration": "Dukkhi-to, a-GE PHON-ta BAND chhilo.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Please reply when you have a moment.",
+      "bengali": "একটু সময় পেলে দয়া করে রিপ্লাই দিও।",
+      "transliteration": "Ektu SHOMoy pel-e da-ya kore RI-play di-o.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Is this number still correct?",
+      "bengali": "এই নম্বরটা কি এখনও ঠিক আছে?",
+      "transliteration": "Ei NUM-bar-ta ki E-shu-no thik a-che?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Text me the details, please.",
+      "bengali": "দয়া করে বিস্তারিতটা আমাকে টেক্সট করো।",
+      "transliteration": "Da-ya kore bi-sta-RI-ta amake TEKS-t ko-ro.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I’ll answer in a minute or two.",
+      "bengali": "আমি এক-দুই মিনিটে উত্তর দেব।",
+      "transliteration": "Ami ek-DUI min-i-te ut-tor deb.",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Can I call you for a quick check?",
+      "bengali": "একটু যাচাই করতে কি তোমাকে ফোন করতে পারি?",
+      "transliteration": "Ektu ja-CHI-TAi-te ki to-ma-ke PHON-te PAR-i?",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I try the New Year greeting",
+      "bengali": "আমি নতুন বছরের শুভেচ্ছা জানাতে চেষ্টা করি",
+      "transliteration": "ami NOU-boer SHU-bhech-cha JAN-a-te TRAY kri",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "We decorate with motifs, not just lights",
+      "bengali": "আমরা শুধু আলো নয়, নকশা দিয়ে সাজাই",
+      "transliteration": "aam-ra SHO-rto a-lo na-y, NOK-sha di-ye sa-ji",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I learn the meaning behind wedding songs",
+      "bengali": "আমি বিয়ের গানের পেছনের মানে শিখি",
+      "transliteration": "ami BI-er gaa-ner pe-chon-ner MAa-ne SHIK-hi",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "After the prayer, we share water",
+      "bengali": "প্রার্থনার পর আমরা পানি ভাগ করি",
+      "transliteration": "pro-arth-naR POR aam-ra PAA-ni bhaag kri",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "I ask about the family origin story",
+      "bengali": "আমি পরিবারের উৎস-গল্প সম্পর্কে জিজ্ঞেস করি",
+      "transliteration": "ami pari-va-rer UTS-gol-po bha-be JI-jes kori",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "Today I watch artisans at work",
+      "bengali": "আজ আমি কারিগরদের কাজ করতে দেখি",
+      "transliteration": "aaj ami kaa-ri-ger-der kaaj kor-te DE-ki",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T07:03:10.837176"
+    },
+    {
+      "english": "We keep songs alive at village fairs",
+      "bengali": "আমরা গ্রাম্য মেলায় গানগুলো জীবিত রাখি",
+      "transliteration": "aam-ra GRAAM-yo ME-la-yi gaaN-gu-lo JEE-vi-to raak-hi",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-24T07:03:10.837176"
     }
   ],
-  "last_updated": "2026-12-23T06:55:34.165615"
+  "last_updated": "2026-12-24T07:03:10.837176"
 }
