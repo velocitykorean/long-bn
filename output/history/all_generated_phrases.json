@@ -36031,7 +36031,399 @@
       "transliteration": "DOZTA BANGLA KORE BUJHIYE BOLBEN?",
       "category": "Doctor & Pharmacy",
       "generated_at": "2026-12-28T07:44:39.274748"
+    },
+    {
+      "english": "Can I see you after work?",
+      "bengali": "কাজ শেষে কি তোমাকে দেখা করতে পারি?",
+      "transliteration": "Kaj SHEShe, ki TOMake DEkha Korte PARi?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I love your eyes when you laugh.",
+      "bengali": "তুমি হাসলে তোমার চোখগুলো আমার ভীষণ ভালো লাগে।",
+      "transliteration": "Tumi HASle, TOMAR chokhgulo AMAR BHiSHon valo LAge.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Tonight, I want to spoil you.",
+      "bengali": "আজ রাতে, আমি তোমাকে একটু আদর করেই দেব।",
+      "transliteration": "Aaj Raate, ami TOMake ektu ADOR korei DIBo.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "What are we celebrating, honestly?",
+      "bengali": "সত্যি বলো, আমরা আজ কী উদযাপন করছি?",
+      "transliteration": "SOTYi bolo, AMRA aaj ki UDoJapon KORChi?",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Hold my waist, just like that.",
+      "bengali": "আমার কোমরটা ধরে রাখো, ঠিক এভাবে।",
+      "transliteration": "AMAR komorTA dhore RAKho, TIK EbhAbe.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Let’s make a tiny plan for two.",
+      "bengali": "দুই জনের জন্য একটু ছোট পরিকল্পনা করি।",
+      "transliteration": "DUi JONer JONno ektu chotTo poriKOLpona KORi.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I’m free, come over if you want.",
+      "bengali": "আমি ফ্রি আছি, চাইলে তুমি চলে এসো।",
+      "transliteration": "Ami FRi aACHi, CHAiLe tumi chole ESO.",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I’m on board with the main idea.",
+      "bengali": "আমি মূল ধারণার সাথে একমত।",
+      "transliteration": "Ami mul dhanar sathe ekmot.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I agree, but I need details.",
+      "bengali": "আমি একমত, কিন্তু কিছু বিস্তারিত দরকার।",
+      "transliteration": "Ami ekmot, kintu kichu bistrito dorkar.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "That feels right to me.",
+      "bengali": "এটা আমার কাছে ঠিকঠাক মনে হচ্ছে।",
+      "transliteration": "Eta amar kache thik-thak mone hocche.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I’m not buying that reasoning.",
+      "bengali": "ওই যুক্তিটা আমি মানছি না।",
+      "transliteration": "Oi juktita ami manchhi na.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Yes, that’s a fair point.",
+      "bengali": "হ্যাঁ, সেটা একটা যুক্তিসঙ্গত কথা।",
+      "transliteration": "Ha, seta ekta yuktishonggat kotha.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I see your side, though.",
+      "bengali": "আমি তোমার দিকটা বুঝতে পারছি, তবে।",
+      "transliteration": "Ami tomar dikhta bujhte parchi, tobe.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I’m mostly aligned, just not fully.",
+      "bengali": "আমি বেশিরভাগ একমত, কিন্তু পুরোটা না।",
+      "transliteration": "Ami beshirag ekmot, kintu purota na.",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Let’s plan with fewer surprises",
+      "bengali": "চলুন কম চমক রেখে প্ল্যান করি,",
+      "transliteration": "cholun kom chokh diye plan kori",
+      "category": "Making Plans",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I’ll map the plan on my phone",
+      "bengali": "আমি ফোনে প্ল্যানটা ম্যাপ করে নেব,",
+      "transliteration": "ami phone-e plan ta map kore nebo",
+      "category": "Making Plans",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "What’s our deadline, in plain words?",
+      "bengali": "আমাদের ডেডলাইনটা কী, সোজা কথায়?",
+      "transliteration": "amader deadline-ta ki, soja kothay",
+      "category": "Making Plans",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Let’s assign tasks by who’s fastest",
+      "bengali": "কার জন্য কে সবচেয়ে দ্রুত করে, সেটাই দেখে টাস্ক ভাগ করি,",
+      "transliteration": "kar jonno ke shobcheye druto kore, setai dekhe task vag kori",
+      "category": "Making Plans",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "We’ll plan a quick launch for tomorrow",
+      "bengali": "আগামীকাল দ্রুত লঞ্চের জন্য প্ল্যান করি,",
+      "transliteration": "agami kaal druto launch-er jonno plan kori",
+      "category": "Making Plans",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Let’s list what we already have",
+      "bengali": "আমরা যেটা আগে থেকেই আছে, সেটা লিস্ট করি,",
+      "transliteration": "amra jet a agge thekei ache, sheta list kori",
+      "category": "Making Plans",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I want a plan we can actually follow",
+      "bengali": "আমি এমন একটা প্ল্যান চাই, যেটা সত্যি সত্যি ফলো করা যাবে,",
+      "transliteration": "ami emon ekta plan chai, jet a satyi satyi folo kora jabe",
+      "category": "Making Plans",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I wash my hands thoroughly first.",
+      "bengali": "আমি আগে ভালোভাবে হাত ধুই।",
+      "transliteration": "ami age bhalo bhabe haat dhui",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I tidy my desk for ten minutes.",
+      "bengali": "আমি দশ মিনিট ডেস্কটা গুছিয়ে নেই।",
+      "transliteration": "ami dash minit deshta guchiye nei",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I make my bed, then relax.",
+      "bengali": "আমি বিছানাটা গোছাই, তারপর একটু স্বস্তি পাই।",
+      "transliteration": "ami bichanata goshi, tarpor ektu sosthi pai",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I open my phone, check missed calls.",
+      "bengali": "আমি ফোন খুলে মিসড কলগুলো দেখি।",
+      "transliteration": "ami fon khule misd kolgulo dekhi",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I grab a warm shower, quickly.",
+      "bengali": "আমি দ্রুত গরম শাওয়ারটা সেরে নিই।",
+      "transliteration": "ami druto gorm shower ta shere nii",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I put on a light fragrance.",
+      "bengali": "আমি হালকা পারফিউম লাগাই।",
+      "transliteration": "ami halka parfyum lagaai",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I take my vitamins with breakfast.",
+      "bengali": "আমি নাশতার সাথে ভিটামিন খাই।",
+      "transliteration": "ami nashtar sathe vitamin khai",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "You never judge me, ever.",
+      "bengali": "তুমি কখনোই আমাকে জাজ করো না, একদম না।",
+      "transliteration": "Tumi KOHNOkei amake JAAJ koro na, ekdom na.",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "We laugh, then the day resets.",
+      "bengali": "আমরা হাসি, তারপর দিনটা আবার ঠিক হয়ে যায়।",
+      "transliteration": "Amra HAASi, tarpor din-ta abar thik hoye jay.",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Your friendship feels safe and steady.",
+      "bengali": "তোমার বন্ধুত্বটা নিরাপদ আর ভরসাজনক লাগে।",
+      "transliteration": "Tomar Bondhutto-ta NIRAPODDho aar bhorosajonk lage.",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I love how we pick up fast.",
+      "bengali": "কীভাবে আমরা তাড়াতাড়ি আগের জায়গায় ফিরে আসি, সেটা আমার ভালো লাগে।",
+      "transliteration": "Ki bhabe amra TAARaatari ager jaygay phire ashi, sheta amar BHALO laage.",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "You make hard days feel shorter.",
+      "bengali": "তুমি কঠিন দিনগুলোকে ছোট মনে করিয়ে দাও।",
+      "transliteration": "Tumi KOTHIN din-gulo-ke SHOTOR mone korie dao.",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Let’s stay friends through everything.",
+      "bengali": "সবকিছুর মধ্যেও চল বন্ধু হিসেবে থাকি।",
+      "transliteration": "Sob-kichhur moddhe-o cholo bondhu hishebe thaki.",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "You tell me, and I listen.",
+      "bengali": "তুমি যেটা বলো, আমি সেটা সত্যি করে শুনি।",
+      "transliteration": "Tumi JETA bolo, ami sheta SHOTTI kore shuni.",
+      "category": "Friendship",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I let myself rest, guilt free.",
+      "bengali": "আমি নিজেকে বিশ্রাম দিতে দিই, বিনা অপরাধবোধে।",
+      "transliteration": "Ami nijeke bishram dite di, BINa oporadh-bode.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Joy is a stranger holding the door.",
+      "bengali": "আনন্দ হলো একজন অপরিচিত মানুষ দরজা ধরে রাখা।",
+      "transliteration": "Anondo holo ekjon oporichito manush dorja dhore rakha.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "My day brightens when I share.",
+      "bengali": "আমি ভাগ করলে দিনটা উজ্জ্বল লাগে।",
+      "transliteration": "Ami vag korle din-ta ujjol lage.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Joy smells like laundry fresh and warm.",
+      "bengali": "আনন্দের গন্ধ যেন তাজা আর উষ্ণ কাপড়চোপড়।",
+      "transliteration": "Anonder gandho jeno taja ar unno kapor-chopord.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I enjoy cooking, just for me.",
+      "bengali": "আমি শুধু নিজের জন্য রান্না করতে উপভোগ করি।",
+      "transliteration": "Ami shudhu nijer jonno ranna korte upoharog kori.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Joy is getting a kind reply.",
+      "bengali": "আনন্দ হলো একটা ভালো, দয়ালু রিপ্লাই পাওয়া।",
+      "transliteration": "Anondo holo ekta bhalo, doyalu reply paowa.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I feel joy in a clean counter.",
+      "bengali": "পরিষ্কার রান্নাঘরের কাউন্টার দেখলেই আনন্দ লাগে।",
+      "transliteration": "Porishkar ranno-gharer kaunter dekhelei anondo lage.",
+      "category": "Joy",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I sketch messy, then refine fast.",
+      "bengali": "আমি এলোমেলোভাবে স্কেচ করি, তারপর দ্রুত পরিমার্জন করি।",
+      "transliteration": "ami elomelo bhabe sketch ki, tārpor drutoparimarjon ki",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I write badly on purpose first.",
+      "bengali": "আমি ইচ্ছা করে আগে খারাপ লিখি।",
+      "transliteration": "ami iccha kore age kharap likhi",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I change the setting to restart.",
+      "bengali": "আমি শুধু জায়গাটা বদলে নতুনভাবে শুরু করি।",
+      "transliteration": "ami sudhu jaygatā bodle nobo kore shuru k",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I turn a problem into prompts.",
+      "bengali": "আমি সমস্যাকে প্রম্পটে বদলে দিই।",
+      "transliteration": "ami somsyake prompt-e bodle diye",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I ask, how would I explain this?",
+      "bengali": "আমি ভাবি, আমি এটা কীভাবে সহজ করে বুঝিয়ে বলব?",
+      "transliteration": "ami bhabi, ami eta ki bhabe shojyo kore bujhiye bolbo",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I borrow a structure, then improvise.",
+      "bengali": "আমি একটা কাঠামো ধার করি, তারপর ইম্প্রোভাইজ করি।",
+      "transliteration": "ami ekta kothām dhar kori, tārpor improvise k",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "I read one line, then respond.",
+      "bengali": "আমি এক লাইনে পড়ি, তারপর সঙ্গে সঙ্গে জবাব দিই।",
+      "transliteration": "ami ek la-i-ne pori, tārpor songi songe jobab diye",
+      "category": "Creativity",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Do less, then feel stable.",
+      "bengali": "কম করো, তারপর স্থিরটা অনুভব করো।",
+      "transliteration": "Kom koro, tarpor sthir anubhob koro.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Let deadlines breathe, too.",
+      "bengali": "ডেডলাইনও একটু শ্বাস নিতে দাও।",
+      "transliteration": "Deadline-o ektu shash nite dao.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Notice when you rush, then ease.",
+      "bengali": "কখন তুমি ছুটে যাচ্ছো বুঝে, তারপর আস্তে করো।",
+      "transliteration": "Kakhon tumi chute jaccho bujhe, tarpor aste koro.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Balance input and recovery today.",
+      "bengali": "আজ ইনপুট আর রিকভারি ব্যালান্স করো।",
+      "transliteration": "Aaj input ar recovery baLANS koro.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Switch from screens to sunlight.",
+      "bengali": "স্ক্রিন থেকে সূর্যের আলোতে সরে যাও।",
+      "transliteration": "Screen theke surjer alote sore jao.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Stand up, reset your inner tempo.",
+      "bengali": "দাঁড়াও, নিজের ভেতরের টেম্পো রিসেট করো।",
+      "transliteration": "Darao, nijer bhitore tempo reset koro.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T07:55:24.372296"
+    },
+    {
+      "english": "Keep one hand on the present.",
+      "bengali": "এক হাতটা এখনকার মুহূর্তে রাখো।",
+      "transliteration": "Ek hat-ta ekhankar muhurte rakh.",
+      "category": "Balance",
+      "generated_at": "2026-12-29T07:55:24.372296"
     }
   ],
-  "last_updated": "2026-12-28T07:44:39.274748"
+  "last_updated": "2026-12-29T07:55:24.372296"
 }
