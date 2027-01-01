@@ -1667,7 +1667,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-31"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Purpose",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Mindfulness",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Travel & Airport",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Hope",
+      "date": "2027-01-01"
+    },
+    {
+      "category": "Kindness",
+      "date": "2027-01-01"
     }
   ],
-  "last_updated": "2026-12-31T07:42:46.736057"
+  "last_updated": "2027-01-01T07:53:16.265100"
 }
