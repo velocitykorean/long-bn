@@ -37599,7 +37599,399 @@
       "transliteration": "tomAr DHOIRyo-ei etAKE shojo kore.",
       "category": "Kindness",
       "generated_at": "2027-01-01T07:53:16.231322"
+    },
+    {
+      "english": "I can trust my first reaction.",
+      "bengali": "আমি আমার প্রথম প্রতিক্রিয়াটাকে বিশ্বাস করতে পারি।",
+      "transliteration": "Ami amar prothom protikriyak e bishwas korte parI.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "My confidence grows with practice.",
+      "bengali": "আমার আত্মবিশ্বাস অনুশীলনের সঙ্গে বাড়ে।",
+      "transliteration": "Amar aatbishwas onushI lener shathe barhe.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I choose courage, even quietly.",
+      "bengali": "আমি সাহস বেছে নেই, এমনকি নীরবে হলেও।",
+      "transliteration": "Ami sahos bO she ni e, evenki nIrbe holeo.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I speak slowly and still sound sure.",
+      "bengali": "আমি ধীরে কথা বলি, তবু নিশ্চিত শোনায়।",
+      "transliteration": "Ami dhI re kotha boli, tObu nischit shonay.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I’m allowed to take my time.",
+      "bengali": "আমার সময় নেওয়ার অধিকার আছে।",
+      "transliteration": "Amar shomoy neoyar odhikar ache.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I don’t need to be fearless.",
+      "bengali": "আমাকে নির্ভীক হতে হবে না।",
+      "transliteration": "Amake nirbhI k hote hobe na.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I can handle awkward moments.",
+      "bengali": "আমি অস্বস্তিকর মুহূর্তও সামলাতে পারি।",
+      "transliteration": "Ami ashostikAr muhurto o samlate parI.",
+      "category": "Confidence",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Do you have fresh bagels today?",
+      "bengali": "আজ কি কি নতুন ব্যাগেল আছে?",
+      "transliteration": "Aj ki ki NUEBO BAGEL ache?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Can I get a coffee to-go?",
+      "bengali": "টেকআউটের জন্য একটা কফি দিতে পারবেন?",
+      "transliteration": "Tekaut-er jonno ekta kofi dite parben?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "What’s your espresso like here?",
+      "bengali": "এখানে এসপ্রেসোটা কেমন হয়?",
+      "transliteration": "Ekhane ES-PRES-so-ta kemon hoy?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Can I add cinnamon to my drink?",
+      "bengali": "আমার পানীয়তে একটু দারুচিনি দেবেন?",
+      "transliteration": "Amar paniye-te ektu daaruCHINI debeN?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Do you sell gluten-free muffins?",
+      "bengali": "আপনার কাছে কি গ্লুটেন ফ্রি মাফিন আছে?",
+      "transliteration": "Apnar kache ki GLOO-ten FREE maf-in ache?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Which bread is best for toast?",
+      "bengali": "টস্ট করার জন্য কোন ব্রেডটা ভালো?",
+      "transliteration": "Tost korar jonno kon BRed-ta bhalo?",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I’ll take a strawberry jam tart.",
+      "bengali": "আমি একটা স্ট্রবেরি জ্যাম টার্ট নেব।",
+      "transliteration": "Ami ekta STROBE-ri JAM TART neb.",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I practice Bengali with my barista.",
+      "bengali": "আমি আমার বারিস্টার সাথে বাংলা অনুশীলন করি।",
+      "transliteration": "ami amar BARISTAR SATHE BANGla ONUSHILon kori",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I go for a night walk, slowly.",
+      "bengali": "আমি রাতে ধীরে ধীরে হাঁটতে যাই।",
+      "transliteration": "ami RATE DHIRE DHIRE HANtte jai",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I swap books with friends this weekend.",
+      "bengali": "এই সপ্তাহান্তে আমি বন্ধুদের সাথে বই বদলাই।",
+      "transliteration": "ei SHAPTahoNte ami bondhuder sathe boi BADLai",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I try simple calligraphy on blank cards.",
+      "bengali": "আমি খালি কার্ডে সহজ ক্যালিগ্রাফি চেষ্টা করি।",
+      "transliteration": "ami KHali CARD-e SOJO KALIGRafi TRY Kori",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I watch a comedy clip, then laugh.",
+      "bengali": "আমি একটা কমেডি ক্লিপ দেখি, তারপর হাসি।",
+      "transliteration": "ami ekTA KOMEDI CLIP dekhi, THEN hasi",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I listen to Rabindra songs on Sundays.",
+      "bengali": "আমি রবীন্দ্রসঙ্গীত শুনি রবিবারে।",
+      "transliteration": "ami ROBINDRO song SHUNI RObibar-e",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I color in a calm adult coloring book.",
+      "bengali": "আমি শান্ত প্রাপ্তবয়স্ক রঙ করার বই রঙ করি।",
+      "transliteration": "ami SHANTO PRAPTOboyosk rong KORar BOi rong kori",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I can handle this, step by step.",
+      "bengali": "আমি এটা সামলাতে পারি, ধাপে ধাপে।",
+      "transliteration": "Ami eṭa samlaite pari, dhape dhape.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I will speak up, even quietly.",
+      "bengali": "আমি কথা বলব, এমনকি খুব নরম স্বরেও।",
+      "transliteration": "Ami kotha bolbo, emni khu n̄orom soreo.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I move with respect for my fear.",
+      "bengali": "ভয়ের প্রতি সম্মান রেখেই আমি এগোই।",
+      "transliteration": "Bho'er prati somman rekhei ami egoi.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "No drama, just steady courage.",
+      "bengali": "কোনো নাটক নয়, শুধু স্থির সাহস।",
+      "transliteration": "Kono ṭhaṭhkom noy, shudhu sṭhir shôhôs.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I ask for clarity, not permission.",
+      "bengali": "আমি অনুমতি নয়, স্পষ্টতা চাই।",
+      "transliteration": "Ami anumoti noy, spashṭota chai.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I can say, I need time, and continue.",
+      "bengali": "আমি বলতে পারি, আমার সময় লাগবে, তবু এগোই।",
+      "transliteration": "Ami bolte pari, amar shomoy lagbe, tobu egoi.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I start anyway, before my mind persuades me.",
+      "bengali": "মনের কথা রাজি করানোর আগেই আমি শুরু করি।",
+      "transliteration": "Moner kotha raji koranor agei ami shuru kori.",
+      "category": "Courage",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Welcome, please take a seat.",
+      "bengali": "স্বাগতম, দয়া করে বসুন।",
+      "transliteration": "SHOAGATOM, dariye PASHUN.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Good to see you again, today.",
+      "bengali": "আজ আবার আপনাকে দেখে ভালো লাগলো।",
+      "transliteration": "AAJ abar APNKE DEkhe BHALO LAGLO.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "How’s your day going so far?",
+      "bengali": "এখন পর্যন্ত আপনার দিন কেমন যাচ্ছে?",
+      "transliteration": "EKHON porjonto apnar DIN kemon JACHHE?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Let me introduce myself, please.",
+      "bengali": "আমি নিজেকে পরিচয় করাই, অনুগ্রহ করে।",
+      "transliteration": "AMI nijeke PORICHOY KORI, ONUGGHOeto kore.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I brought a small gift for you.",
+      "bengali": "আমি আপনার জন্য একটা ছোট উপহার এনেছি।",
+      "transliteration": "AMI apnar jonno EKta CHOTO UPohar ENECHI.",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Can we have a quick chat?",
+      "bengali": "আমরা কি একটু দ্রুত কথা বলতে পারি?",
+      "transliteration": "AMRA ki Ektu DRITTO kotha bolte PARI?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Do you prefer tea or water?",
+      "bengali": "আপনি চা নেবেন, নাকি পানি?",
+      "transliteration": "APNI CHA nebEn, naki PONI?",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Can I pay bills by bank transfer?",
+      "bengali": "আমি কি ব্যাংক ট্রান্সফারের মাধ্যমে বিল দিতে পারি?",
+      "transliteration": "Ami ki Bank TRANS-fer-er madhyome bill dite pari?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "How do I reset my PIN?",
+      "bengali": "আমার পিন রিসেট কীভাবে করব?",
+      "transliteration": "Amar pin RESET kibhabe korbo?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "My card is expiring, what now?",
+      "bengali": "আমার কার্ডের মেয়াদ শেষ হচ্ছে, এখন কী করব?",
+      "transliteration": "Amar card-er MEYAD shesh hocche, ekhON ki korbo?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Do you offer contactless card payments?",
+      "bengali": "আপনাদের কি কনট্যাক্টলেস কার্ড পেমেন্ট আছে?",
+      "transliteration": "Apnader ki CONTACT-less card PAYMENT ache?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "How long does a transfer take?",
+      "bengali": "একটি ট্রান্সফার আসতে সাধারণত কত সময় লাগে?",
+      "transliteration": "EkTi TRANS-fer aste samoNno-tot kat somoy lage?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Can I convert cash to foreign currency?",
+      "bengali": "আমি কি টাকা বদলে বিদেশি মুদ্রা নিতে পারি?",
+      "transliteration": "Ami ki taka BODLe bideshi murra nite pari?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "What are your ATM withdrawal limits today?",
+      "bengali": "আজকে এটিএম থেকে ক্যাশ তোলার সীমা কত?",
+      "transliteration": "Ajke ATM theke CASH tolar SEEMA koto?",
+      "category": "Banking & Money",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I do one useful thing now.",
+      "bengali": "আমি এখন একটি কাজে লাগার মতো কাজ করি।",
+      "transliteration": "Ami ekhon ekṭi kaj-e-lagār moto kaj kori.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "My focus stays on the next step.",
+      "bengali": "আমার মনোযোগ থাকে পরের ধাপেই।",
+      "transliteration": "Amar monōyog thāke porer dhapei.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I invest time, not just hopes.",
+      "bengali": "আমি আশা নয়, সময়েই বিনিয়োগ করি।",
+      "transliteration": "Ami āśā noy, somoiei binog kori.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I ask for help, then act.",
+      "bengali": "আমি সাহায্য চাই, তারপর কাজ শুরু করি।",
+      "transliteration": "Ami sāhājjo chāi, tarpor kaj śuru kori.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I turn pressure into fuel, calmly.",
+      "bengali": "আমি চাপকে জ্বালানিতে বদলাই, শান্তভাবে।",
+      "transliteration": "Ami chāp-ke jalānite bodlai, śāntabhābe.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I protect my plan from distractions.",
+      "bengali": "আমি আমার পরিকল্পনাকে বিভ্রান্তি থেকে বাঁচাই।",
+      "transliteration": "Ami amar porikalponāke bibhrānti theke bāńchāi.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "I review, adjust, and keep going.",
+      "bengali": "আমি দেখি, ঠিক করি, তারপর এগোই।",
+      "transliteration": "Ami dekhi, ṭhik kori, tarpor egoi.",
+      "category": "Success",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Is there a shortcut to Market Street?",
+      "bengali": "মার্কেট স্ট্রিটে শর্টকাট আছে কি?",
+      "transliteration": "Market STREET-e SHORT-cut ACHHE ki?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "How far is the station from here?",
+      "bengali": "এখান থেকে স্টেশনটা কত দূর?",
+      "transliteration": "Ekhon Theke STESHAN-tA koto DŪR?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Which bus stop is best for downtown?",
+      "bengali": "ডাউনটাউনের জন্য কোন বাস স্টপটা ভালো?",
+      "transliteration": "DAUN-tAUR-ne JONNO KON BUS STOP-tA bhALO?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Can I walk there in ten minutes?",
+      "bengali": "আমি কি দশ মিনিটে হেঁটে যেতে পারব?",
+      "transliteration": "Ami ki DŪSH minITE H JETE parbo?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Where is the ticket office nearby?",
+      "bengali": "কাছেই টিকিট অফিসটা কোথায়?",
+      "transliteration": "Kachai TIKET OFFICETa kothai?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Do you know the way to the harbor?",
+      "bengali": "আপনি কি বন্দর এলাকায় যাওয়ার পথ জানেন?",
+      "transliteration": "APni ki BANDOR elAkay JAOAR POTH JANen?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T07:31:16.965129"
+    },
+    {
+      "english": "Is there a bridge I should cross?",
+      "bengali": "আমি কি কোনো সেতু পার হব?",
+      "transliteration": "Ami ki kono SETU pAR hob?",
+      "category": "Asking for Directions",
+      "generated_at": "2027-01-02T07:31:16.965129"
     }
   ],
-  "last_updated": "2027-01-01T07:53:16.231322"
+  "last_updated": "2027-01-02T07:31:16.965129"
 }
